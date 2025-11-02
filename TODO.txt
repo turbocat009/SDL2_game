@@ -1,0 +1,5 @@
+- Things to fix
+Fix build img files
+Fix Crash on object
+Die
+Controller Input center text button
